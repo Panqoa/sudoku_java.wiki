@@ -1,4 +1,4 @@
-# Welcome to the sudoku_java !
+# Welcome to sudoku_java !
 
 This is a command line based sudoku game built in java. Currently only 4x4 and 9x9 sudoku are supported.
 
